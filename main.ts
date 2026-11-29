@@ -312,3 +312,5 @@ try {
   fs.writeFileSync(target, encodePng());
 }
 console.log("Wrote " + target);
+// Determinism note: fixed stories, no clock, no network, no randomness.
+// Two runs of this program produce identical entry.png bytes.
